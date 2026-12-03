@@ -1,1 +1,1 @@
-FROM hashicorp/consul:2.1.0
+FROM hashicorp/consul:2.1.1
